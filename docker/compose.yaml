@@ -3,7 +3,7 @@ name: n8n
 # n8n + Postgres reachable only over Tailscale. ts-n8n and n8n sit on one named bridge network.
 # Tailscale Serve proxies https://<node>.<tailnet>.ts.net to http://n8n:5678, so restarting either container does
 # not strand the other. No ports are published on the host, and there is no public edge (no Caddy, no 80/443).
-# n8n image 2.48.7 = stable on 2026-11-20, digest sha256:fabce3e9...d63861 (first 8 and last 6 chars, checked on Docker Hub).
+# n8n image 2.49.9 = stable on 2026-11-30, digest sha256:ad0b4e46...08eeea (first 8 and last 6 chars, read from the pulled image on the VPS).
 # Deploy: python scripts/deploy.py stage|sidecar|up  (two steps: the n8n URLs need the sidecar's DNS name)
 # SSH recovery: cd /opt/n8n/docker && docker compose -p n8n --env-file /opt/n8n/.env up -d --force-recreate
 
@@ -80,7 +80,7 @@ services:
         max-file: "5"
 
   n8n:
-    image: docker.n8n.io/n8nio/n8n:2.48.7
+    image: docker.n8n.io/n8nio/n8n:2.49.9
     container_name: n8n
     restart: unless-stopped
     networks:
