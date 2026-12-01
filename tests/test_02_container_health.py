@@ -19,7 +19,7 @@ def test_container_running_healthy(vps, name):
 
 
 def test_images_are_the_pinned_tags(vps):
-    assert inspect(vps, "n8n")["Config"]["Image"] == "docker.n8n.io/n8nio/n8n:2.48.7"
+    assert inspect(vps, "n8n")["Config"]["Image"] == "docker.n8n.io/n8nio/n8n:2.49.9"
     assert inspect(vps, "n8n-postgres")["Config"]["Image"] == "postgres:16.16-alpine"
     assert inspect(vps, "ts-n8n")["Config"]["Image"] == "tailscale/tailscale:v1.104.7"
 

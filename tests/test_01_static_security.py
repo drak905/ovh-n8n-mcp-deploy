@@ -15,7 +15,7 @@ from conftest import ROOT, git_files
 COMPOSE = ROOT / "docker" / "compose.yaml"
 SERVE = ROOT / "docker" / "ts-config" / "ts-serve.json"
 SCRIPTS = ROOT / "scripts"
-N8N_IMAGE = "docker.n8n.io/n8nio/n8n:2.48.7"
+N8N_IMAGE = "docker.n8n.io/n8nio/n8n:2.49.9"
 
 
 @pytest.fixture(scope="module")

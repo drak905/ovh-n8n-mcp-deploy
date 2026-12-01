@@ -1,6 +1,6 @@
 # n8n on a VPS, reachable only over Tailscale
 
-n8n 2.48.7 with Postgres 16, behind a Tailscale sidecar. Nothing is published on the host, there is no public edge
+n8n 2.49.9 with Postgres 16, behind a Tailscale sidecar. Nothing is published on the host, there is no public edge
 (no Caddy, no ports 80/443), and the host firewall, packages and SSH are not touched.
 
 ```
